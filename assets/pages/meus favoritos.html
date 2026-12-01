@@ -19,33 +19,37 @@
     <header class="header-container">
         <div class ="logo">
             <a href="../../index.html"> 
-                <img src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+                <img src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             </a>
         </div>
-    <nav class="nav-capsula">
+    <nav class="nav-capsula" aria-label="Navegação principal">
             <ul class="bar-navegacao">
                 <li><a href="/index.html" class="botoes" >Catálogo</a></li>
-                <li><a href="/assets/pages/novidades.html" class="botoes"><i class="bi bi-newspaper"></i>Novidades</a></li>
-                <li><a href="/assets/pages/minhas compras.html" class="botoes"><i class="bi bi-cart2"></i>Minhas Compras</a></li>
+                <li><a href="/assets/pages/novidades.html" class="botoes"><i class="bi bi-newspaper"  aria-hidden="true"></i>Novidades</a></li>
+                <li><a href="/assets/pages/minhas compras.html" class="botoes"><i class="bi bi-cart2" aria-hidden="true"></i>Minhas Compras</a></li>
                 <li><a href="/assets/pages/B2d.html" class="botoes"></i>B2DEV</a></li>
                 <li><a href="/assets/pages/cadastro.html" class="botao-cad"><i></i>Cadastro</a></li>
             </ul>
         </nav>
         <div class="busca-bootstrap">
             <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Search">
-                <button class="btn btn-outline-warning" type="submit"><i class="bi bi-search"></i></button>
+                <label for="busca-favoritos" class="visually-hidden">Pesquisar jogos</label>
+                <input id="busca-favoritos" name="busca" class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Pesquisar jogos">
+                <button class="btn btn-outline-warning" type="submit" aria-label="Buscar">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
             </form>
         </div>
     </header>
+
     <main class="conteudo">
-        <div>
+        <section>
             <H1 class="titulos">Meus Favoritos</H1>
                 <p class="subtitulos">Aqui você pode adicionar os jogos que você marcou como favoritos para fácil acesso e referência futura. Aproveite para explorar e gerenciar sua lista de favoritos!</p>
-        </div>
+        </section>
 
         <section id="catalogo">
-            <h2>📌Salvos</h2>
+            <h2><span aria-hidden="true">📌</span> Salvos</h2>
             <div class="card-container">
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg"  alt="Imagem Jogo" title="Imagem Jogo " loading="lazy">
@@ -68,7 +72,6 @@
                     <p>"Desenvolvedor / Nota / Gênero / Classificação indicativa"</p>
                     <p>Preço: R$ 0,00</p >
                 </article>
-                
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg"  alt="Imagem Jogo " title="Imagem Jogo " loading="lazy">
                     <h3 class="titulo-card">"Nome do Jogo"</h3>
@@ -84,18 +87,17 @@
                     <p>Preço: R$ 0,00</p >
                 </article>
             </div>
+
         <section class="dica">
-            <h2>💡 Dica da Iara</h2>
+            <h2><span aria-hidden="true">💡</span> Dica da Iara</h2>
             <p>Você agora pode sincronizar sua lista de favoritos com as atualizações e promoções direto no seu gmail de cadastro. Fique sempre atualizado!</p>
-            <div > 
+            <div> 
                 <input type="radio" class="radio-dica" id="dica" name="dica">
                 <label class="autoriza" for="autorização"> Gostaria de estar sempre atualizado e autorizo o recebimento de promoções e atualizações.</label>
             </div>
         </section>
-
     </main>
     
-</body>
 <footer>
     <div class="footer-coluna">
         <h4>Plataforma</h4>
@@ -116,11 +118,11 @@
             <li><i class="bi bi-twitter-x"></i>Iaraggames</li>
         </ul>
         <div class="footer-marca">
-            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             <p>Plataforma indie 100% dedicada a valorização de studios independentes e produções nacionais.</p>
             <p>Versão atual v1.1.1</p>
     </div>
     </div>
 </footer>
-
+</body>
 </html>

@@ -22,45 +22,58 @@
     <header class="header-container">
             <div class ="logo">
                 <a href="../../index.html"> 
-                    <img src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+                    <img src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
                 </a>
             </div>
-        <nav class="nav-capsula">
+        <nav class="nav-capsula" aria-label="Navegação principal">
             <ul class="bar-navegacao">
                 <li><a href="/index.html" class="botoes" >Catálogo</a></li>
-                <li><a href="/assets/pages/meus favoritos.html" class="botoes"><i class="bi bi-bookmark-heart"></i>Meus Favoritos</a></li>
-                <li><a href="/assets/pages/minhas compras.html" class="botoes"><i class="bi bi-cart2"></i>Minhas Compras</a></li>
-                <li><a href="/assets/pages/B2d.html" class="botoes"></i>B2DEV</a></li>
+                <li><a href="/assets/pages/meus favoritos.html" class="botoes" aria-hidden="true"><i class="bi bi-bookmark-heart"></i>Meus Favoritos</a></li>
+                <li><a href="/assets/pages/minhas compras.html" class="botoes" aria-hidden="true"><i class="bi bi-cart2"></i>Minhas Compras</a></li>
+                <li><a href="/assets/pages/B2d.html" class="botoes" ></i>B2DEV</a></li>
                 <li><a href="/assets/pages/cadastro.html" class="botao-cad"><i></i>Cadastro</a></li>
             </ul>
         </nav>
         <div class="busca-bootstrap">
             <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Search">
-                <button class="btn btn-outline-warning" type="submit"><i class="bi bi-search"></i></button>
+                <label for="busca-novidades" class="visually-hidden">Pesquisar jogos</label>
+                <input id="busca-novidades" name="busca" class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Pesquisar jogos">
+                <button class="btn btn-outline-warning" type="submit" aria-label="Buscar">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
             </form>
         </div>
     </header>
-        <H1 class="titulos">Novidades & Atualizações</H1>
-        <p class="subtitulos">Acompanhe todas as melhorias, patches de sistema e novidades que estão chegando na sua plataforma indie Iara Games.</p>
+<main>
+        <section class="bloco-cabecalho">
+            <h1 class="titulos">Novidades &amp; Atualizações</h1>
+            <p class="subtitulos">Acompanhe todas as melhorias, patches de sistema e novidades que estão chegando na sua plataforma indie Iara Games.</p>
+        </section>
 
-    <main class="conteudo">
-        <section class="sessão-atualizados">
-        <h2>🔥Em destaque: Jogos com Updates recentes.</h2>
-    <div class="card-container">
-        <article class="card">
-            <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem Jogo Lançamento 1" title="Imagem Jogo Lançamento 1" loading="lazy">
-            <h3 class="titulo-card">"Nome do Jogo"</h3>
-            <p>Última atualização realizada: 01/10/2026 ás 23:59</p>
-            <p>Otimização de texturas para a resolução 4k.</p>
-        </article>
-        <article class="card">
-            <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem Jogo Lançamento 2" title="Imagem Jogo Lançamento 2" loading="lazy">
-            <h3 class="titulo-card">"Nome do Jogo" </h3>
-            <p>Última atualização realizada: 18/09/2026 ás 23:59</p>
-            <p>Melhoria de graficos e expansão de catálogo.</p>
-        </article>
-    </div>
+    <section class="secao-atualizados">
+            <h2><span aria-hidden="true">🔥</span> Em destaque: Jogos com updates recentes</h2>
+            <div class="row g-3 card-container">
+                <article class="col-12 col-md-6">
+                    <div class="card h-100">
+                        <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" class="card-img-top" alt="Cena de jogo em destaque com iluminação atmosférica" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="titulo-card">"Nome do Jogo"</h3>
+                            <p>Última atualização realizada: 01/10/2026 às 23:59</p>
+                            <p>Otimização de texturas para a resolução 4K.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-12 col-md-6">
+                    <div class="card h-100">
+                        <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" class="card-img-top" alt="Cena de jogo em destaque com cenário detalhado" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="titulo-card">"Nome do Jogo"</h3>
+                            <p>Última atualização realizada: 18/09/2026 às 23:59</p>
+                            <p>Melhoria de gráficos e expansão de catálogo.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </section>
     
     <section class="sessão-atualiza">
@@ -79,19 +92,18 @@
         <p>Data de lançamento: 00/00/0000 ás 00:00h</p>   
     </section>
 
-    <section class="comentarios">
-        <h2> 💬 Deixe seu comentario ou sugestão</h2>
+<section class="comentarios">
+        <h2><span aria-hidden="true">💬</span> Deixe seu comentario ou sugestão</h2>
         <p> Compartilhe conosco sua opnião:</p>
     <div class="form-field">
         <label for="fieldTextarea" class="form-label"></label>
         <textarea class="form-control" id="fieldTextarea" rows="3"></textarea>
-    <p>O seu feedback, aqui importa!</p>
-    <button class="btn-solid" type="submit">Enviar</button>
-    
-</div>
+        <p>O seu feedback, aqui importa!</p>
+        <button class="btn-solid" type="submit">Enviar</button>
+    </div>
+</section>
 
-    </section>
-    </main>
+</main>
 <footer>
     <div class="footer-coluna">
         <h4>Plataforma</h4>
@@ -103,20 +115,20 @@
         </ul>
         <h4 class="contato">Contato</h4>
         <ul>
-            <li><i class="bi bi-envelope-at"></i>: iaragames.sac@gmail.com</li>
-            <li><i class="bi bi-telephone"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
+            <li><i class="bi bi-envelope-at" aria-hidden="true"></i>: iaragames.sac@gmail.com</li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
         </ul>
         <h4 class="redessociais">Social</h4>
         <ul >
-            <li><i class="bi bi-instagram"></i>iaraindie</li>
-            <li><i class="bi bi-twitter-x"></i>Iaraggames</li>
+            <li><i class="bi bi-instagram" aria-hidden="true"></i>iaraindie</li>
+            <li><i class="bi bi-twitter-x" aria-hidden="true"></i>Iaraggames</li>
         </ul>
         <div class="footer-marca">
-            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             <p>Plataforma indie 100% dedicada a valorização de studios independentes e produções nacionais.</p>
             <p>Versão atual v1.1.1</p>
     </div>
     </div>
 </footer>
-
+</body>
 </html>

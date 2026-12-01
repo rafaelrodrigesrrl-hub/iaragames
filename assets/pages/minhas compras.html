@@ -16,35 +16,40 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <header class="header-container">
+    <header class="header-container" >
         <div class ="logo">
             <a href="../../index.html"> 
-                <img   src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+                <img   src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             </a>
         </div>
-    <nav class="nav-capsula">
+    <nav class="nav-capsula" aria-label="Navegação principal">
             <ul class="bar-navegacao">
                 <li><a href="/index.html" class="botoes" >Catálogo</a></li>
-                <li><a href="/assets/pages/novidades.html" class="botoes"><i class="bi bi-newspaper"></i>Novidades</a></li>
-                <li><a href="/assets/pages/meus favoritos.html" class="botoes"><i class="bi bi-bookmark-heart"></i>Meus Favoritos</a></li>
+                <li><a href="/assets/pages/novidades.html" class="botoes"><i class="bi bi-newspaper" aria-hidden="true"></i>Novidades</a></li>
+                <li><a href="/assets/pages/meus favoritos.html" class="botoes"><i class="bi bi-bookmark-heart" aria-hidden="true"></i>Meus Favoritos</a></li>
                 <li><a href="/assets/pages/B2d.html" class="botoes"></i>B2DEV</a></li>
                 <li><a href="/assets/pages/cadastro.html" class="botao-cad"><i></i>Cadastro</a></li>
             </ul>
         </nav>
         <div class="busca-bootstrap">
             <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Search">
-                <button class="btn btn-outline-warning" type="submit"><i class="bi bi-search"></i></button>
+                <label for="busca-compras" class="visually-hidden">Pesquisar jogos</label>
+                <input id="busca-compras" name="busca" class="form-control me-2" type="search" placeholder="Pesquisar jogos..." aria-label="Pesquisar jogos">
+                <button class="btn btn-outline-warning" type="submit" aria-label="Buscar">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
             </form>
         </div>
     </header>
+
     <main class="conteudo">
-        <div>
+        <section>
             <H1 class="titulos">Minhas Compras</H1>
                 <p class="subtitulos">Aqui você pode visualizar todas as compras que você realizou em nossa plataforma de jogos. </p>
-        </div>
-    <section id="catalogo">
-            <h2>🛒 Carrinho</h2>
+        </section>
+
+    <section id="carrinho" class="secao-carrinho">
+            <h2><span aria-hidden="true">🛒</span> Carrinho</h2>
                 <p>Você tem 1 (um) item no seu carrinho</p>
             <div class="card-container">
                 <article class="card">
@@ -54,10 +59,12 @@
                     <p>"Desenvolvedor / Nota / Gênero / Classificação indicativa"</p>
                     <p>Preço: R$ 0,00</p >
                 </article>
-    </section>
-    <div>
-        <a class="botoes finalizar">Finalizar compra</a>
+    <div class="resumo-carrinho">
+        <p class="total-carrinho">Total: <strong>R$ 0,00</strong></p>
+        <button type="button" class="botoes">Finalizar compra</button>
     </div>
+</section>
+    </section>
 
     <section id="catalogo">
         <h2>Produtos relacionados ao seu carrinho</h2>
@@ -69,7 +76,7 @@
                     <p>"Descrição rápida do jogo."</p>
                     <p>"Desenvolvedor / Nota / Gênero / Classificação indicativa"</p>
                     <p>Preço: R$ 0,00</p >
-                        <a class="botoes">Adicionar ao carrinho</a>
+                    <button type="button" class="botoes">Adicionar ao carrinho</button>
                 </article>
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem " title="Imagem Jogo " loading="lazy">
@@ -77,7 +84,7 @@
                     <p>"Descrição rápida do jogo."</p>
                     <p>"Desenvolvedor / Nota / Gênero / Classificação indicativa"</p>
                     <p>Preço: R$ 0,00</p >
-                        <a class="botoes">Adicionar ao carrinho</a>
+                    <button type="button" class="botoes">Adicionar ao carrinho</button>
                 </article>
             </div>
     </section>
@@ -90,33 +97,34 @@
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem " title="Imagem Jogo " loading="lazy">
                     <h3 class="titulo-card">Nome do Jogo </h3>
                     <p>Compra realizada dia 07/10/26 ás 16:31</p>
-                    <p>Forma de pagamento: <i class="bi bi-wallet2"></i> Pix</p>
+                    <p>Forma de pagamento: <i class="bi bi-wallet2" aria-hidden="true" ></i> Pix</p>
                     <p>Preço: R$ 0,00</p >
                 </article>
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem " title="Imagem Jogo " loading="lazy">
                     <h3 class="titulo-card">Nome do Jogo </h3>
                     <p>Compra realizada dia 18/10/26 ás 05:48</p>
-                    <p>Forma de pagamento: <i class="bi bi-wallet2"></i> Débito (final: 5511)</p>
+                    <p>Forma de pagamento: <i class="bi bi-wallet2" aria-hidden="true"></i> Débito (final: 5511)</p>
                     <p>Preço: R$ 0,00</p >
                 </article>
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem " title="Imagem Jogo " loading="lazy">
                     <h3 class="titulo-card">Nome do Jogo </h3>
                     <p>Compra realizada dia 03/08/26 ás 15:35</p>
-                    <p>Forma de pagamento: <i class="bi bi-wallet2"></i> Credito 2x (final: 2211)</p>
+                    <p>Forma de pagamento: <i class="bi bi-wallet2" aria-hidden="true"></i> Credito 2x (final: 2211)</p>
                     <p>Preço: R$ 0,00</p >
                 </article>
                 <article class="card">
                     <img src="../imagens/pexels-bennett-tobias-889753-1797137.jpg" alt="Imagem " title="Imagem Jogo " loading="lazy">
                     <h3 class="titulo-card">Nome do Jogo </h3>
                     <p>Compra realizada dia 02/07/26 ás 17:25</p>
-                    <p>Forma de pagamento: <i class="bi bi-wallet2"></i> Pix</p>
+                    <p>Forma de pagamento: <i class="bi bi-wallet2" aria-hidden="true"></i> Pix</p>
                     <p>Preço: R$ 0,00</p>
                 </article>
             </div>
     </section>
-</body>
+</main>
+
 <footer>
     <div class="footer-coluna">
         <h4>Plataforma</h4>
@@ -128,20 +136,20 @@
         </ul>
         <h4 class="contato">Contato</h4>
         <ul>
-            <li><i class="bi bi-envelope-at"></i>: iaragames.sac@gmail.com</li>
-            <li><i class="bi bi-telephone"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
+            <li><i class="bi bi-envelope-at" aria-hidden="true"></i>: iaragames.sac@gmail.com</li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
         </ul>
         <h4 class="redessociais">Social</h4>
         <ul >
-            <li><i class="bi bi-instagram"></i>iaraindie</li>
-            <li><i class="bi bi-twitter-x"></i>Iaraggames</li>
+            <li><i class="bi bi-instagram" aria-hidden="true"></i>iaraindie</li>
+            <li><i class="bi bi-twitter-x" aria-hidden="true"></i>Iaraggames</li>
         </ul>
         <div class="footer-marca">
-            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             <p>Plataforma indie 100% dedicada a valorização de studios independentes e produções nacionais.</p>
             <p>Versão atual v1.1.1</p>
     </div>
     </div>
 </footer>
-
+</body>
 </html>

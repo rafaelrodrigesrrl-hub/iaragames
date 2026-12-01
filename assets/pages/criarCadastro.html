@@ -28,19 +28,19 @@
     
     <div class="box-cad">
         <label for="email">Email:</label>
-        <i class="bi bi-envelope"></i>
+        <i class="bi bi-envelope" aria-hidden="true"></i>
         <input type="email" placeholder="Ex:abcd@gmail.com" id="email" name="email" required>
     </div>
 
     <div class="box-cad">
         <label for="telefone">Telefone:</label>
-        <i class="bi bi-telephone"></i>
+        <i class="bi bi-telephone" aria-hidden="true" ></i>
         <input type="tel" placeholder="Ex: (00) 00000-0000" id="telefone" name="telefone" required>
     </div>
 
     <div class="box-cad">
         <label for="data-nascimento">Data de Nascimento:</label>
-        <i class="bi bi-calendar"></i>
+        <i class="bi bi-calendar" aria-hidden="true"></i>
         <input type="date" id="data-nascimento" name="data-nascimento" required>   
     </div>
 
@@ -51,28 +51,29 @@
 
     <div class="box-cad">
         <label for="senha">Senha:</label>
-        <i class="bi bi-eye-slash" id="toggleSenha"></i>
+        <i class="bi bi-eye-slash" id="toggleSenha" aria-hidden="true"></i>
         <input type="password" placeholder="Digite sua senha" id="senha" name="senha" required>
     </div>
 
     <div class="box-cad">
         <label for="confirmar-senha">Confirmar Senha:</label>
-        <i class="bi bi-eye-slash" id="toggleConfirmarSenha"></i>
+        <i class="bi bi-eye-slash" id="toggleConfirmarSenha" ></i>
         <input type="password" placeholder="Confirme sua senha" id="confirmar-senha" name="confirmar-senha" required>
     </div>
 
-<div class="box-cad termo-container"> 
-    <input type="radio" class="radio" id="termo" name="termo">
-    <label for="termo"> Li e aceito os termos de uso e privacidade</label>
-</div>
+    <div class="box-cad termo-container">
+        <input type="checkbox" class="radio" id="termo" name="termo" required>
+        <label for="termo">Li e aceito os termos de uso e privacidade</label>
+    </div>
 
-    <div >
+    <div>
         <button class="botoes"type="submit">Cadastrar</button>
         <button class="botoes"type="reset">Limpar</button>
         <a href="cadastro.html"class="botao-cad">Já tenho cadastro</a>
     </div>
     </form>
-</body>
+</main>
+
 <footer>
     <div class="footer-coluna">
         <h4>Plataforma</h4>
@@ -84,20 +85,20 @@
         </ul>
         <h4 class="contato">Contato</h4>
         <ul>
-            <li><i class="bi bi-envelope-at"></i>: iaragames.sac@gmail.com</li>
-            <li><i class="bi bi-telephone"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
+            <li><i class="bi bi-envelope-at" aria-hidden="true"></i>: iaragames.sac@gmail.com</li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i>:<a href="tel: (11) 9999-9999"> (11) 9999-9999</a></li>
         </ul>
         <h4 class="redessociais">Social</h4>
         <ul >
-            <li><i class="bi bi-instagram"></i>iaraindie</li>
-            <li><i class="bi bi-twitter-x"></i>Iaraggames</li>
+            <li><i class="bi bi-instagram" aria-hidden="true"></i>iaraindie</li>
+            <li><i class="bi bi-twitter-x" aria-hidden="true"></i>Iaraggames</li>
         </ul>
         <div class="footer-marca">
-            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games">
+            <img class="logo-footer" src="../imagens/logoicon.png" alt="IaraGames Logo" title="Iara Games Logo com figura da iara e tipografia estilizada">
             <p>Plataforma indie 100% dedicada a valorização de studios independentes e produções nacionais.</p>
             <p>Versão atual v1.1.1</p>
     </div>
     </div>
 </footer>
-
+</body>
 </html>
